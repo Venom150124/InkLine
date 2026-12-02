@@ -1,0 +1,433 @@
+{
+  "locale": "en",
+  "htmlLang": "en",
+  "ogLocale": "en_US",
+  "meta": {
+    "title": "aiXcoder · Intelligent software development on code LLMs",
+    "description": "aiXcoder connects requirement understanding, task decomposition, code generation, test verification and delivery through a multi-agent architecture, delivering private, sovereign intelligent software development for enterprises.",
+    "ogTitle": "aiXcoder · Intelligent software development on code LLMs",
+    "ogDescription": "Make complex R&D a certain delivery. Multi-agent collaboration · Large–small model collaboration · Sovereign private deployment.",
+    "ogImage": "assets/img/og-cover-en.png",
+    "ogImageAlt": "aiXcoder — Make complex R&D a certain delivery",
+    "ogSiteName": "aiXcoder",
+    "twitterTitle": "aiXcoder · Intelligent software development on code LLMs",
+    "twitterDescription": "Make complex R&D a certain delivery. Multi-agent collaboration · Large–small model collaboration · Sovereign private deployment.",
+    "orgName": "Beijing aiXcoder Technology Co., Ltd.",
+    "orgDescription": "Enterprise intelligent software development provider offering multi-agent collaboration, domain model training and sovereign private deployment.",
+    "orgEmail": "business@aixcoder.com"
+  },
+  "links": {
+    "assessmentSubject": "Enterprise technical assessment",
+    "productSubject": "Product inquiry",
+    "models": "https://www.aixcoder.com/en/models",
+    "platform": "https://www.aixcoder.com/en/products#platform",
+    "solutions": "https://www.aixcoder.com/en/solutions",
+    "officialSite": "https://www.aixcoder.com/en"
+  },
+  "ui": {
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "langSwitchLabel": "Language",
+    "skipLink": "Skip to main content",
+    "brandHomeAria": "aiXcoder home",
+    "dialogCapability": "Core capabilities",
+    "dialogCloseAria": "Close details",
+    "dialogCloseText": "Close",
+    "dialogConsult": "Ask about this product"
+  },
+  "nav": {
+    "desktopAria": "Main navigation",
+    "mobileAria": "Mobile navigation",
+    "items": [
+      { "href": "#approach", "label": "Philosophy" },
+      { "href": "#products", "label": "Products" },
+      { "href": "#platform", "label": "Platform" },
+      { "href": "#cases", "label": "In the field" },
+      { "href": "#about", "label": "About" }
+    ],
+    "mobileItems": [
+      { "href": "#approach", "index": "01", "label": "Philosophy" },
+      { "href": "#products", "index": "02", "label": "Product matrix" },
+      { "href": "#platform", "index": "03", "label": "Enterprise Hub" },
+      { "href": "#cases", "index": "04", "label": "In the field" },
+      { "href": "#about", "index": "05", "label": "About us" },
+      { "href": "#contact", "index": "06", "label": "Contact" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "AI × SOFTWARE ENGINEERING / SINCE 2013",
+    "title": "Make complex R&D<br>a <em>certain delivery</em>",
+    "lead": "From requirement understanding to verified delivery, aiXcoder embeds AI into your real codebase, R&D workflow and private compute — closing the end-to-end intelligent R&D loop.",
+    "ctaPrimary": "Book a technical assessment",
+    "ctaSecondary": "Explore the product matrix",
+    "trustOrg": "Beijing aiXcoder Technology Co., Ltd.",
+    "trustCert": "CAICT Trusted-AI Level 4+ certification",
+    "console": {
+      "aria": "Agent R&D loop runtime illustration",
+      "command": "aixcoder run",
+      "commandArg": "refactor payment gateway",
+      "steps": [
+        { "name": "Understand requirements and acceptance criteria", "time": "8.2s" },
+        { "name": "Index codebase · 128 files", "time": "12.4s" },
+        { "name": "Decompose into 7 subtasks", "time": "3.1s" },
+        { "name": "Generate patch · 23 files", "time": "26.8s" },
+        { "name": "Verify tests · 218 passed", "time": "41.0s" }
+      ],
+      "diffFile": "services/payment/gateway.ts",
+      "diffAdds": "+23 −11",
+      "floatValue": "94.4",
+      "floatUnit": "%",
+      "floatLabel": "Code change application accuracy<br><small>aiXapply-4B</small>",
+      "footTests": "218 tests passed",
+      "footSecret": "0 secret leaked"
+    },
+    "stats": {
+      "year": "2013",
+      "yearLabel": "The starting point for deep-learning code research",
+      "papers": "100",
+      "papersLabel": "Top-conference papers, many of them pioneering",
+      "certValue": "4+",
+      "certUnit": "level",
+      "certLabel": "CAICT Trusted-AI triple certification",
+      "agents": "6",
+      "agentsLabel": "Scenario-specific R&D agents"
+    }
+  },
+  "ticker": {
+    "aria": "Key industries with proven deployments",
+    "items": [
+      { "label": "Telecom", "en": "TELECOM" },
+      { "label": "Energy", "en": "ENERGY" },
+      { "label": "Aerospace", "en": "AEROSPACE" },
+      { "label": "Finance", "en": "FINANCE" },
+      { "label": "Proven at scale in mission-critical domains", "en": "PROVEN IN PRODUCTION" }
+    ]
+  },
+  "approach": {
+    "label": "<span>01</span> APPROACH / PHILOSOPHY",
+    "title": "Not faster completion,<br>but a complete <em>engineering loop</em>",
+    "intro": "Enterprises need more than a model that can chat. They need a system that finishes the task, gets it right and stays auditable. aiXcoder applies three layers of capability to put LLMs into real engineering work.",
+    "pillars": [
+      {
+        "title": "Scenario-specific agent construction",
+        "desc": "Enterprise-grade Harness engineering supplies task context, isolates execution and verifies real completion. From requirement understanding and task decomposition to code generation and test verification, it automates end-to-end R&D work.",
+        "tags": ["Agent loop", "Context engineering", "Multi-agent", "Self-verification"]
+      },
+      {
+        "title": "Large–small model collaboration",
+        "desc": "Large models act as the global cognition and decision hub for complex tasks; small models take high-frequency, patterned and deterministic subtasks. Intelligent routing optimizes cost and performance together.",
+        "tags": ["Intelligent routing", "Task atomization", "Specialized small models", "Domain fine-tuning"]
+      },
+      {
+        "title": "Sovereign tech-stack adaptation",
+        "desc": "Full-stack adaptation from chips and inference engines to models, with fully private intranet deployment and integrated training and inference delivery. Models, training and tools never leave the enterprise network.",
+        "tags": ["Ascend", "Hygon DCU", "Kylin OS", "UOS"]
+      }
+    ],
+    "quote": "Not letting the model claim completion,<br>but making every task <em>verifiably complete</em>",
+    "cite": "aiXcoder · Enterprise Harness Engineering"
+  },
+  "model": {
+    "label": "<span>02</span> LATEST MODEL / RELEASE",
+    "tags": ["OPEN SOURCE", "May 2026", "aiXapply-4B"],
+    "title": "4B parameters,<br>matching frontier <em>accuracy</em>",
+    "lead": "A specialized small model for the high-frequency agent subtask of code change application. It merges AI-generated snippets precisely back into source files — deployable on a single consumer GPU, with task latency cut from about 100 seconds to seconds.",
+    "metrics": [
+      { "unit": "%", "label": "Code change application accuracy", "note": "397B frontier model at 94.8%" },
+      { "unit": "B", "label": "Parameter scale", "note": "Deployable on a single RTX 4090" },
+      { "unit": "×", "label": "Inference speedup", "note": "Measured on consumer GPUs" },
+      { "unit": "×", "label": "Lower task latency", "note": "From ~100s to seconds" }
+    ],
+    "ctaRepo": "View repository",
+    "ctaFamily": "Explore the model family",
+    "card": {
+      "aria": "aiXapply-4B performance specifications",
+      "head": "MODEL CARD / 001",
+      "status": "DEPLOYED",
+      "titleHtml": "aiXapply<span>-4B</span>",
+      "sub": "Code change application · Specialized small model",
+      "bars": [
+        { "label": "aiXapply-4B", "value": "94.4%" },
+        { "label": "397B frontier model", "value": "94.8%" }
+      ],
+      "specs": [
+        { "label": "PARAMS", "value": "4B" },
+        { "label": "DEPLOY", "value": "1× RTX 4090" },
+        { "label": "SPEEDUP", "value": "15×" },
+        { "label": "LICENSE", "value": "Open Source" }
+      ],
+      "note": "Accuracy benchmark: code change application task, higher is better"
+    }
+  },
+  "products": {
+    "label": "<span>03</span> PRODUCT MATRIX",
+    "title": "Six agents,<br>covering the entire <em>R&D lifecycle</em>",
+    "intro": "From requirements, coding and testing to documentation and algorithm implementation, every agent works independently and collaborates on Enterprise Hub. Select a card to see its capabilities.",
+    "order": ["plugin", "cli", "test", "wiki", "requirement", "math"],
+    "hubLabel": "ENTERPRISE HUB",
+    "hubTitle": "One control plane for every agent.",
+    "items": {
+      "plugin": {
+        "index": "01",
+        "name": "CodeAgent Plugin",
+        "cardName": "CodeAgent <span>Plugin</span>",
+        "tagline": "Team-level coding agent inside the IDE",
+        "cardDesc": "VS Code and JetBrains with Agent / Plan / Ask modes; cross-file edits, terminal and MCP tool calls, project-level understanding and completion.",
+        "tags": ["VS Code", "JetBrains", "Private deployment"],
+        "dialog": {
+          "kicker": "PRODUCT / 01",
+          "title": "CodeAgent Plugin",
+          "tagline": "Team-level coding agent inside the IDE",
+          "desc": "Covers VS Code and JetBrains. Agent / Plan / Ask modes adapt to task complexity, handling cross-file edits, terminal and MCP tool calls as well as project-level codebase understanding and completion.",
+          "points": [
+            "Three modes: Agent executes autonomously, Plan plans before acting, Ask is read-only Q&A.",
+            "Cross-file edits, terminal commands and MCP tool calls run entirely inside the enterprise network.",
+            "Uses your own models and knowledge bases; team know-how can be packaged as custom agents and distributed centrally.",
+            "Every AI-generated change can be reviewed, accepted or rejected; large–small model collaboration keeps compute cost under control."
+          ],
+          "meta": ["Form factor · IDE plugin", "Deployment · Fully private", "Best for · Enterprise R&D teams"]
+        }
+      },
+      "cli": {
+        "index": "02",
+        "name": "CodeAgent CLI",
+        "cardName": "CodeAgent <span>CLI</span>",
+        "tagline": "Coding agent in your terminal",
+        "cardDesc": "Natural-language CLI with cross-file and cross-repository batch edits; callable from shell, Makefile and CI pipelines, sharing models with Plugin.",
+        "tags": ["CLI", "CI/CD", "Batch refactoring"],
+        "dialog": {
+          "kicker": "PRODUCT / 02",
+          "title": "CodeAgent CLI",
+          "tagline": "Coding agent in your terminal",
+          "desc": "Puts the coding agent in the terminal. It supports natural-language conversations and cross-file, cross-repository batch changes, and can be called directly from shell scripts, Makefiles and CI pipelines, sharing models and capabilities with Plugin.",
+          "points": [
+            "Natural-language-driven batch changes across files and repositories.",
+            "Runs as one automated step in shell, Makefile or CI pipelines.",
+            "Built on the same foundation as CodeAgent Plugin, sharing enterprise models, knowledge and configuration.",
+            "Suited to terminal power users, platform engineering and automation teams."
+          ],
+          "meta": ["Form factor · Command-line tool", "Integration · shell / CI", "Best for · Platform engineering and automation"]
+        }
+      },
+      "test": {
+        "index": "03",
+        "name": "TestAgent",
+        "cardName": "Test<span>Agent</span>",
+        "tagline": "Software testing agent",
+        "cardDesc": "Full coverage of unit, integration and system tests. Generates and verifies cases, scripts and execution results from requirement documents.",
+        "tags": ["Unit testing", "Integration testing", "Case generation"],
+        "dialog": {
+          "kicker": "PRODUCT / 03",
+          "title": "TestAgent",
+          "tagline": "Software testing agent",
+          "desc": "A software testing agent for R&D teams, covering unit, integration and system tests. It generates test cases and scripts from requirement documents, executes them and feeds results back to close the testing loop.",
+          "points": [
+            "Requirement → case → script → execution, generated and verified end to end.",
+            "Covers unit, integration and system tests, adapting to existing enterprise test frameworks.",
+            "Feeds test results back to help locate issues and drive fix iterations.",
+            "Deployed at scale in telecom, with a 70%+ test-case acceptance rate."
+          ],
+          "meta": ["Form factor · Testing agent", "Coverage · Unit / integration / system", "Outcome · 70%+ case acceptance"]
+        }
+      },
+      "wiki": {
+        "index": "04",
+        "name": "CodeWiki",
+        "cardName": "Code<span>Wiki</span>",
+        "tagline": "Codebase analysis and documentation agent",
+        "cardDesc": "Analyzes architecture and code logic, generates high-quality project documentation that updates with code changes and is shared on the intranet.",
+        "tags": ["Architecture analysis", "Doc generation", "Knowledge sharing"],
+        "dialog": {
+          "kicker": "PRODUCT / 04",
+          "title": "CodeWiki",
+          "tagline": "Codebase analysis and documentation agent",
+          "desc": "Analyzes project architecture and code logic in depth and generates high-quality project documentation. Documentation updates in real time with code changes and is shared across the enterprise intranet, turning the codebase from a personal asset into organizational knowledge.",
+          "points": [
+            "Automatically parses project architecture, module dependencies and core call chains.",
+            "Generates project-level documentation that updates with code changes.",
+            "Shared on the enterprise intranet for team knowledge reuse and handover.",
+            "Works with codebase analysis so agents truly understand enterprise code."
+          ],
+          "meta": ["Form factor · Documentation agent", "Deployment · Enterprise intranet", "Best for · Architecture governance and knowledge capture"]
+        }
+      },
+      "requirement": {
+        "index": "05",
+        "name": "Requirement Agent",
+        "cardName": "Requirement <span>Agent</span>",
+        "tagline": "Requirements agent",
+        "cardDesc": "Reshapes software requirements and design with AI, embedding it across discovery, clarification, generation and management for traceable delivery.",
+        "tags": ["Requirement clarification", "Design documents", "End-to-end traceability"],
+        "dialog": {
+          "kicker": "PRODUCT / 05",
+          "title": "Requirement Agent",
+          "tagline": "Requirements agent",
+          "desc": "Reshapes software requirements and design with AI, turning translation loss in R&D into a manageable process. AI is embedded across requirement discovery, clarification, generation and management, making the path from requirement to implementation controllable and traceable.",
+          "points": [
+            "Requirement discovery, clarification, decomposition and document generation.",
+            "Traceability from requirement to design, task and implementation.",
+            "Reduces information loss between business and engineering.",
+            "Fits existing enterprise requirement processes instead of replacing them."
+          ],
+          "meta": ["Form factor · Requirements agent", "Coverage · Full requirements lifecycle", "Value · Traceable R&D chain"]
+        }
+      },
+      "math": {
+        "index": "06",
+        "name": "Math2Code",
+        "cardName": "Math<span>2Code</span>",
+        "tagline": "Formulas and algorithmic specs → production code",
+        "cardDesc": "Combines rule engines with LLMs to parse complex formulas in LaTeX, design documents and papers, generating reliable code with bidirectional traceability.",
+        "tags": ["LaTeX", "Algorithm engineering", "Bidirectional traceability"],
+        "dialog": {
+          "kicker": "PRODUCT / 06",
+          "title": "Math2Code",
+          "tagline": "Formulas and algorithmic specs → production code",
+          "desc": "Combines a rule engine with LLMs to convert complex formulas and algorithmic specifications in LaTeX, design documents and papers into highly reliable production code. Code and formulas are traceable both ways, suited to algorithm-intensive and high-assurance scenarios.",
+          "points": [
+            "Parses complex formulas in LaTeX, design documents and papers.",
+            "Generates runnable production code with a test verification loop.",
+            "Bidirectional code–formula traceability for review, validation and maintenance.",
+            "Built for aerospace, energy and other domains with high algorithmic and reliability demands."
+          ],
+          "meta": ["Form factor · Code generation agent", "Input · LaTeX / design documents", "Trait · Bidirectional code–formula traceability"]
+        }
+      }
+    }
+  },
+  "platform": {
+    "label": "<span>04</span> ENTERPRISE HUB / AI CONTROL PLANE",
+    "title": "One control plane,<br>governing every <em>agent</em>",
+    "lead": "When agents, models, knowledge bases and rules are scattered across teams and tools, AI becomes ungovernable. Enterprise Hub spans every product: end-to-end private, governable, observable and auditable.",
+    "items": [
+      { "title": "Agent governance", "desc": "Configure models, MCP, Skills, knowledge bases and built-in rules centrally; package them by task, tech stack and role, then distribute on demand." },
+      { "title": "Program analysis", "desc": "Lets agents truly understand the enterprise codebase and call analysis autonomously across the software lifecycle." },
+      { "title": "Knowledge reuse", "desc": "Captures and shares team conversation knowledge and soft workflows to avoid duplicate work and make complex delivery reliable." }
+    ],
+    "orbit": ["Agents", "Models", "MCP", "Skills", "Knowledge", "Prompts"],
+    "coreName": "Enterprise Hub",
+    "coreSub": "CONTROL PLANE",
+    "badges": ["End-to-end private deployment", "Models and data stay on-prem", "Sovereign chip adaptation"],
+    "foot": "Turn fragmented AI resources into a <strong>governable enterprise capability</strong>.",
+    "cta": "Explore the platform"
+  },
+  "cases": {
+    "label": "<span>05</span> IN THE FIELD",
+    "title": "Proven in the most demanding industries,<br>running <em>real R&D</em>",
+    "intro": "Data from real development environments. In finance, aerospace, energy and telecom — where security and reliability requirements are highest — aiXcoder is already deployed at scale.",
+    "items": [
+      {
+        "industry": "Finance",
+        "en": "FINANCE",
+        "metricValue": "35",
+        "metricUnit": "%+",
+        "label": "Share of generated code",
+        "desc": "A large bank at scale: 8M lines of code generated and 100k automatic corrections; 6,000+ users and 2,000+ daily active users, with 90% of developers finding it valuable.",
+        "stats": [
+          { "value": "8M", "label": "Lines of code generated" },
+          { "value": "6,000+", "label": "Users" }
+        ]
+      },
+      {
+        "industry": "Aerospace",
+        "en": "AEROSPACE",
+        "metricValue": "20",
+        "metricUnit": "+ models",
+        "label": "Software · delivered in 9 months",
+        "desc": "The industry's first intelligent generator for control-algorithm software. It parses algorithm design documents and generates high-assurance C code with reliability hardening: 200+ algorithm modules serving lunar exploration.",
+        "stats": [
+          { "value": "200+", "label": "Algorithm modules" },
+          { "value": "9 months", "label": "Delivery cycle" }
+        ]
+      },
+      {
+        "industry": "Energy",
+        "en": "ENERGY",
+        "metricValue": "250",
+        "metricUnit": "k+ lines",
+        "label": "AI-generated code",
+        "desc": "China's first code LLM dedicated to nuclear power. Across 15 real projects, 29% of code was generated with an 80%+ compile pass rate, fully adapted to sovereign chips.",
+        "stats": [
+          { "value": "80%+", "label": "Compile pass rate" },
+          { "value": "15", "label": "Real projects" }
+        ]
+      },
+      {
+        "industry": "Telecom",
+        "en": "TELECOM",
+        "metricValue": "70",
+        "metricUnit": "%+",
+        "label": "Test-case acceptance",
+        "desc": "TestAgent deployed at scale. Requirement → case → script generated end to end: 60% execution pass rate and 50% faster test-script development.",
+        "stats": [
+          { "value": "60%", "label": "Execution pass rate" },
+          { "value": "+50%", "label": "Script development efficiency" }
+        ]
+      }
+    ],
+    "note": "Some client names are withheld for confidentiality. All figures come from real delivery projects."
+  },
+  "about": {
+    "label": "<span>06</span> ABOUT",
+    "title": "From the lab<br>to the <em>intranets</em> of mission-critical industries",
+    "lead1": "The aiXcoder team are pioneers in deep-learning-based program understanding and generation. Since 2013 we have explored deep learning for code understanding and generation; in 2017 we founded Beijing aiXcoder Technology Co., Ltd. and moved from the lab into industry.",
+    "lead2": "aiXcoder is now deployed at scale in aerospace, telecom, energy, finance and other mission-critical sectors, and closed a Series A++ round in January 2025.",
+    "timeline": [
+      { "year": "2013", "title": "Research begins", "desc": "Entered deep-learning code understanding and generation, publishing among the earliest academic papers." },
+      { "year": "2017", "title": "Company founded", "desc": "Beijing aiXcoder Technology Co., Ltd. was founded, moving from the lab to industrialization." },
+      { "year": "2025", "title": "Series A++", "desc": "Closed a Series A++ round to keep investing in enterprise AI R&D systems." },
+      { "year": "2026", "title": "aiXapply-4B open-sourced", "desc": "A 4B scenario-specific small model with accuracy comparable to hundred-billion-scale models." }
+    ],
+    "credentials": [
+      { "kicker": "CERTIFICATION", "title": "CAICT Trusted-AI Level 4+", "desc": "Code LLM · Intelligent coding tools · Intelligent maturity" },
+      { "kicker": "QUALIFICATION", "title": "National High-Tech Enterprise", "desc": "Specialized and Sophisticated SME, Beijing" },
+      { "kicker": "ECOSYSTEM", "title": "Huawei Ascend Technology Certification", "desc": "Compatible with Hygon, Iluvatar CoreX, Enflame, Baixin and more" },
+      { "kicker": "STANDARD", "title": "Member of MIIT AI Standardization Committee", "desc": "MIIT/TC1 member · Core author of multiple industry standards" },
+      { "kicker": "RECOGNITION", "title": "Forbes China AI Tech TOP 50", "desc": "Typical case of AI-empowered industry development, Beijing" },
+      { "kicker": "RESEARCH", "title": "100+ top-conference papers", "desc": "Multiple pioneering results in intelligent software engineering" }
+    ]
+  },
+  "contact": {
+    "label": "<span>07</span> GET STARTED / CONTACT",
+    "title": "Turn your codebase<br>into <em>intelligent R&D</em>",
+    "lead": "Assessment → enterprise codebase POC → private deployment. Supports enterprise private compute, including sovereign chips.",
+    "cta": "Book a technical assessment",
+    "steps": [
+      { "title": "Assessment", "desc": "Map R&D scenarios, code assets and security boundaries, then define verifiable goals." },
+      { "title": "Enterprise codebase POC", "desc": "Validate results, cost and integration paths on a real codebase." },
+      { "title": "Private deployment", "desc": "Fully on-prem deployment with sovereign chips and your own models." }
+    ]
+  },
+  "footer": {
+    "brandDesc": "Intelligent software development on code LLMs<br>Sovereign · End-to-end private deployment",
+    "columns": [
+      {
+        "title": "Products",
+        "links": [
+          { "label": "Product matrix", "href": "#products", "external": false },
+          { "label": "Enterprise Hub", "href": "#platform", "external": false },
+          { "label": "aiXapply-4B", "href": "#model", "external": false }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          { "label": "About us", "href": "#about", "external": false },
+          { "label": "In the field", "href": "#cases", "external": false },
+          { "label": "Solutions", "href": "https://www.aixcoder.com/en/solutions", "external": true }
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          { "label": "business@aixcoder.com", "href": "mailto:business@aixcoder.com", "external": false },
+          { "label": "Book an assessment", "href": "#contact", "external": false },
+          { "label": "Official site", "href": "https://www.aixcoder.com/en", "external": true }
+        ]
+      }
+    ],
+    "copyright": "© 2026 Beijing aiXcoder Technology Co., Ltd. All rights reserved.",
+    "beianLabel": "ICP License: 京ICP备17028945号-2",
+    "note": "CAICT Trusted-AI Level 4+ certification · Code LLM / Intelligent coding tools / Intelligent maturity"
+  }
+}
