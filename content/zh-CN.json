@@ -1,0 +1,433 @@
+{
+  "locale": "zh-CN",
+  "htmlLang": "zh-CN",
+  "ogLocale": "zh_CN",
+  "meta": {
+    "title": "aiXcoder 硅心科技 · 企业级智能化软件研发",
+    "description": "aiXcoder 以多智能体协同架构，贯通需求理解、任务拆解、代码生成、测试验证与成果交付，为企业提供私有化、国产化的智能化软件研发体系。",
+    "ogTitle": "aiXcoder 硅心科技 · 企业级智能化软件研发",
+    "ogDescription": "让复杂研发，成为确定的交付。多智能体协同 · 大小模型协同 · 国产化私有部署。",
+    "ogImage": "assets/img/og-cover.png",
+    "ogImageAlt": "aiXcoder 硅心科技 · 让复杂研发，成为确定的交付",
+    "ogSiteName": "aiXcoder 硅心科技",
+    "twitterTitle": "aiXcoder 硅心科技 · 企业级智能化软件研发",
+    "twitterDescription": "让复杂研发，成为确定的交付。多智能体协同 · 大小模型协同 · 国产化私有部署。",
+    "orgName": "北京硅心科技有限公司",
+    "orgDescription": "企业级智能化软件研发服务商，提供多智能体协同、领域化模型训练与国产化私有部署。",
+    "orgEmail": "business@aixcoder.com"
+  },
+  "links": {
+    "assessmentSubject": "企业技术评估咨询",
+    "productSubject": "产品咨询",
+    "models": "https://www.aixcoder.com/zh/models",
+    "platform": "https://www.aixcoder.com/zh/products#platform",
+    "solutions": "https://www.aixcoder.com/zh/services",
+    "officialSite": "https://www.aixcoder.com/"
+  },
+  "ui": {
+    "menuOpen": "打开菜单",
+    "menuClose": "关闭菜单",
+    "langSwitchLabel": "语言切换",
+    "skipLink": "跳到主要内容",
+    "brandHomeAria": "aiXcoder 首页",
+    "dialogCapability": "核心能力",
+    "dialogCloseAria": "关闭详情",
+    "dialogCloseText": "关闭",
+    "dialogConsult": "咨询该产品"
+  },
+  "nav": {
+    "desktopAria": "主导航",
+    "mobileAria": "移动端导航",
+    "items": [
+      { "href": "#approach", "label": "理念" },
+      { "href": "#products", "label": "产品" },
+      { "href": "#platform", "label": "平台" },
+      { "href": "#cases", "label": "实践" },
+      { "href": "#about", "label": "关于" }
+    ],
+    "mobileItems": [
+      { "href": "#approach", "index": "01", "label": "理念" },
+      { "href": "#products", "index": "02", "label": "产品矩阵" },
+      { "href": "#platform", "index": "03", "label": "Enterprise Hub" },
+      { "href": "#cases", "index": "04", "label": "行业实践" },
+      { "href": "#about", "index": "05", "label": "关于我们" },
+      { "href": "#contact", "index": "06", "label": "联系我们" }
+    ]
+  },
+  "hero": {
+    "eyebrow": "AI × SOFTWARE ENGINEERING / SINCE 2013",
+    "title": "让复杂研发，<br>成为<em>确定的交付</em>",
+    "lead": "从需求理解到成果验证，aiXcoder 以多智能体协同架构，把 AI 能力嵌入企业真实的代码库、研发流程与私有算力，跑通端到端的智能研发闭环。",
+    "ctaPrimary": "预约技术评估",
+    "ctaSecondary": "查看产品矩阵",
+    "trustOrg": "北京硅心科技有限公司",
+    "trustCert": "信通院可信 AI 4+ 级认证",
+    "console": {
+      "aria": "智能体研发闭环运行示意",
+      "command": "aixcoder run",
+      "commandArg": "重构支付网关",
+      "steps": [
+        { "name": "理解需求与验收条件", "time": "8.2s" },
+        { "name": "索引代码库 · 128 files", "time": "12.4s" },
+        { "name": "拆解 7 个子任务", "time": "3.1s" },
+        { "name": "生成补丁 · 23 files", "time": "26.8s" },
+        { "name": "测试验证 · 218 passed", "time": "41.0s" }
+      ],
+      "diffFile": "services/payment/gateway.ts",
+      "diffAdds": "+23 −11",
+      "floatValue": "94.4",
+      "floatUnit": "%",
+      "floatLabel": "代码变更应用准确率<br><small>aiXapply-4B</small>",
+      "footTests": "218 tests passed",
+      "footSecret": "0 secret leaked"
+    },
+    "stats": {
+      "year": "2013",
+      "yearLabel": "深度学习代码研究起点",
+      "papers": "100",
+      "papersLabel": "顶会论文，多篇开创性成果",
+      "certValue": "4+",
+      "certUnit": "级",
+      "certLabel": "信通院可信 AI 三重认证",
+      "agents": "6",
+      "agentsLabel": "场景化研发智能体"
+    }
+  },
+  "ticker": {
+    "aria": "已落地的关键行业",
+    "items": [
+      { "label": "通信", "en": "TELECOM" },
+      { "label": "能源", "en": "ENERGY" },
+      { "label": "航天", "en": "AEROSPACE" },
+      { "label": "金融", "en": "FINANCE" },
+      { "label": "关键领域规模化落地", "en": "PROVEN IN PRODUCTION" }
+    ]
+  },
+  "approach": {
+    "label": "<span>01</span> APPROACH / 核心理念",
+    "title": "不是更快的补全，<br>而是更完整的<em>工程闭环</em>",
+    "intro": "企业需要的不是一个会聊天的模型，而是一套能把任务做完、做对、可审计的系统。aiXcoder 用三层能力，把大模型放进真实的研发工程里。",
+    "pillars": [
+      {
+        "title": "场景化智能体构建",
+        "desc": "以企业级 Harness 工程补齐任务上下文、隔离执行环境、验证真实完成。从需求理解、任务拆解到代码生成与测试验证，实现端到端研发任务自动化。",
+        "tags": ["智能体循环", "上下文工程", "多智能体", "自我验证"]
+      },
+      {
+        "title": "大小模型协同架构",
+        "desc": "大模型作为全局认知与决策中枢，专注复杂任务；小模型承接高频、模式化、确定性强的子任务。智能路由让成本与效能同时达到最优解。",
+        "tags": ["智能路由", "任务原子化", "专精小模型", "领域微调"]
+      },
+      {
+        "title": "国产化技术栈适配",
+        "desc": "从芯片、推理引擎到模型全链路适配，支持全内网私有化部署与训推一体交付。模型、训练、工具均不出企业内网。",
+        "tags": ["昇腾", "海光 DCU", "麒麟 OS", "统信 UOS"]
+      }
+    ],
+    "quote": "不是让模型「自行声称完成」，<br>而是让每一个任务<em>经验证地完成</em>",
+    "cite": "aiXcoder · 企业级 Harness 工程"
+  },
+  "model": {
+    "label": "<span>02</span> LATEST MODEL / 最新发布",
+    "tags": ["OPEN SOURCE", "2026.05", "aiXapply-4B"],
+    "title": "4B 参数，<br>跑出前沿大模型的<em>准确率</em>",
+    "lead": "面向 Agent 高频子任务「代码变更应用」的场景化专精小模型。把 AI 生成的代码片段精准合并回源文件——单张消费级显卡即可部署，任务延迟从百秒级降至数秒。",
+    "metrics": [
+      { "unit": "%", "label": "代码变更应用准确率", "note": "397B 前沿模型为 94.8%" },
+      { "unit": "B", "label": "参数规模", "note": "单张 RTX 4090 可部署" },
+      { "unit": "×", "label": "推理加速", "note": "消费级显卡实测" },
+      { "unit": "×", "label": "任务延迟降低", "note": "百秒级 → 数秒级" }
+    ],
+    "ctaRepo": "查看开源仓库",
+    "ctaFamily": "了解模型家族",
+    "card": {
+      "aria": "aiXapply-4B 性能规格",
+      "head": "MODEL CARD / 001",
+      "status": "DEPLOYED",
+      "titleHtml": "aiXapply<span>-4B</span>",
+      "sub": "代码变更应用 · 场景化专精小模型",
+      "bars": [
+        { "label": "aiXapply-4B", "value": "94.4%" },
+        { "label": "397B 前沿大模型", "value": "94.8%" }
+      ],
+      "specs": [
+        { "label": "PARAMS", "value": "4B" },
+        { "label": "DEPLOY", "value": "1× RTX 4090" },
+        { "label": "SPEEDUP", "value": "15×" },
+        { "label": "LICENSE", "value": "Open Source" }
+      ],
+      "note": "准确率基准：代码变更应用任务，越高越好"
+    }
+  },
+  "products": {
+    "label": "<span>03</span> PRODUCT MATRIX / 产品矩阵",
+    "title": "六个智能体，<br>覆盖研发<em>全流程</em>",
+    "intro": "从需求、编码、测试到文档与算法落地，每一个智能体都能独立工作，也能在 Enterprise Hub 上协同。点击卡片，查看能力详情。",
+    "order": ["plugin", "cli", "test", "wiki", "requirement", "math"],
+    "hubLabel": "ENTERPRISE HUB",
+    "hubTitle": "一个管控平台，管住所有智能体。",
+    "items": {
+      "plugin": {
+        "index": "01",
+        "name": "CodeAgent Plugin",
+        "cardName": "CodeAgent <span>Plugin</span>",
+        "tagline": "IDE 内的团队级编码智能体",
+        "cardDesc": "覆盖 VS Code 与 JetBrains，Agent / Plan / Ask 三种模式自由切换；跨文件改动、终端与 MCP 工具调用、项目级理解与补全。",
+        "tags": ["VS Code", "JetBrains", "私有化"],
+        "dialog": {
+          "kicker": "PRODUCT / 01",
+          "title": "CodeAgent Plugin",
+          "tagline": "IDE 内的团队级编码智能体",
+          "desc": "覆盖 VS Code 与 JetBrains 两大主流 IDE。Agent / Plan / Ask 三种模式按任务复杂度自由切换，既能做跨文件改动与终端、MCP 工具调用，也能完成项目级代码库理解与补全。",
+          "points": [
+            "三种工作模式：Agent 自主执行、Plan 先规划后执行、Ask 只读问答。",
+            "跨文件改动、终端命令与 MCP 工具调用，完整运行在企业内网。",
+            "调用企业自有模型与知识库，团队经验可封装为自定义智能体统一下发。",
+            "AI 生成的每处改动都可逐一复审、一键采纳或驳回，大小模型协同控制算力成本。"
+          ],
+          "meta": ["交付形态 · IDE 插件", "部署 · 全内网私有化", "适用 · 企业研发团队"]
+        }
+      },
+      "cli": {
+        "index": "02",
+        "name": "CodeAgent CLI",
+        "cardName": "CodeAgent <span>CLI</span>",
+        "tagline": "终端里的编码智能体",
+        "cardDesc": "命令行自然语言对话，跨文件、跨仓库批量改动；shell、Makefile 与 CI 皆可调用，与 Plugin 同源共享模型。",
+        "tags": ["CLI", "CI/CD", "批量重构"],
+        "dialog": {
+          "kicker": "PRODUCT / 02",
+          "title": "CodeAgent CLI",
+          "tagline": "终端里的编码智能体",
+          "desc": "把编码智能体放进终端。支持自然语言对话与跨文件、跨仓库批量改动，可被 shell 脚本、Makefile 与 CI 流水线直接调用，与 Plugin 同源共享模型与能力。",
+          "points": [
+            "自然语言驱动的跨文件、跨仓库批量改动。",
+            "可作为 shell、Makefile 或 CI 流水线中的一步自动执行。",
+            "与 CodeAgent Plugin 同源，共享企业模型、知识与配置。",
+            "适合终端重度用户、平台工程与自动化团队。"
+          ],
+          "meta": ["交付形态 · 命令行工具", "集成 · shell / CI", "适用 · 平台工程与自动化"]
+        }
+      },
+      "test": {
+        "index": "03",
+        "name": "TestAgent",
+        "cardName": "Test<span>Agent</span>",
+        "tagline": "软件测试智能体",
+        "cardDesc": "单元、集成、系统测试全覆盖。从需求文档到测试用例、测试脚本与执行结果，全流程自动生成与验证。",
+        "tags": ["单元测试", "集成测试", "用例生成"],
+        "dialog": {
+          "kicker": "PRODUCT / 03",
+          "title": "TestAgent",
+          "tagline": "软件测试智能体",
+          "desc": "面向研发团队的软件测试智能体，覆盖单元、集成与系统测试。从需求文档出发自动生成测试用例与脚本，执行并反馈结果，形成完整的测试闭环。",
+          "points": [
+            "需求 → 用例 → 脚本 → 执行，全流程自动生成与验证。",
+            "单元、集成、系统测试全覆盖，适配企业既有测试框架。",
+            "测试结果回流，辅助定位问题并驱动修复迭代。",
+            "已在通信行业规模化落地，测试用例接受率 70%+。"
+          ],
+          "meta": ["交付形态 · 测试智能体", "覆盖 · 单元 / 集成 / 系统", "成效 · 用例接受率 70%+"]
+        }
+      },
+      "wiki": {
+        "index": "04",
+        "name": "CodeWiki",
+        "cardName": "Code<span>Wiki</span>",
+        "tagline": "代码库分析与文档智能体",
+        "cardDesc": "全面解析项目架构与代码逻辑，自动生成项目级高质量文档，随代码变更实时更新，并在企业内网共享。",
+        "tags": ["架构分析", "文档生成", "知识共享"],
+        "dialog": {
+          "kicker": "PRODUCT / 04",
+          "title": "CodeWiki",
+          "tagline": "代码库分析与文档智能体",
+          "desc": "全面解析项目架构与代码逻辑，自动生成项目级高质量文档。文档随代码变更实时更新，并在企业内网共享，让代码库从个人资产变成组织知识。",
+          "points": [
+            "自动解析项目架构、模块依赖与核心调用链。",
+            "生成项目级文档，并随代码变更实时更新。",
+            "企业内网共享，支持团队知识复用与交接。",
+            "与代码库分析能力协同，帮助智能体真正读懂企业代码。"
+          ],
+          "meta": ["交付形态 · 文档智能体", "部署 · 企业内网", "适用 · 架构治理与知识沉淀"]
+        }
+      },
+      "requirement": {
+        "index": "05",
+        "name": "Requirement Agent",
+        "cardName": "Requirement <span>Agent</span>",
+        "tagline": "需求智能体",
+        "cardDesc": "用 AI 重塑软件需求与设计。深度融入需求挖掘、梳理、生成、管理全生命周期，让需求到实现的过程可控、可追溯。",
+        "tags": ["需求澄清", "设计文档", "全链路追溯"],
+        "dialog": {
+          "kicker": "PRODUCT / 05",
+          "title": "Requirement Agent",
+          "tagline": "需求智能体",
+          "desc": "用 AI 重塑软件需求与设计，把研发过程中的「翻译损耗」转化为可管理的过程。AI 深度融入需求挖掘、梳理、生成与管理全生命周期，让需求到实现可控、可追溯。",
+          "points": [
+            "需求挖掘、澄清、拆解与文档生成。",
+            "从需求到设计、任务与实现的链路追溯。",
+            "降低业务与研发之间的信息损耗。",
+            "融入企业既有需求管理流程，而非另起一套。"
+          ],
+          "meta": ["交付形态 · 需求智能体", "覆盖 · 需求全生命周期", "价值 · 可追溯的研发链路"]
+        }
+      },
+      "math": {
+        "index": "06",
+        "name": "Math2Code",
+        "cardName": "Math<span>2Code</span>",
+        "tagline": "公式与算法规约 → 工程代码",
+        "cardDesc": "规则引擎与大模型结合，解析 LaTeX、设计文档、论文中的复杂公式，生成高可靠工程代码，代码与公式双向溯源。",
+        "tags": ["LaTeX", "算法工程化", "双向溯源"],
+        "dialog": {
+          "kicker": "PRODUCT / 06",
+          "title": "Math2Code",
+          "tagline": "公式与算法规约 → 工程代码",
+          "desc": "规则引擎与大模型结合，将 LaTeX、设计文档、论文中的复杂公式与算法规约转换为高可靠工程代码。代码与公式双向溯源，适合算法密集型与高可信场景。",
+          "points": [
+            "解析 LaTeX、设计文档与论文中的复杂公式。",
+            "生成可运行的工程代码，并配套测试校验闭环。",
+            "代码与公式双向溯源，便于审查、验证与维护。",
+            "面向航天、能源等算法与可靠性要求高的领域。"
+          ],
+          "meta": ["交付形态 · 代码生成智能体", "输入 · LaTeX / 设计文档", "特性 · 代码与公式双向溯源"]
+        }
+      }
+    }
+  },
+  "platform": {
+    "label": "<span>04</span> ENTERPRISE HUB / 企业级 AI 管控平台",
+    "title": "一个管控平台，<br>管住所有<em>智能体</em>",
+    "lead": "当智能体、模型、知识库与规则散落在各团队、各工具中，AI 就失控了。Enterprise Hub 横跨全部产品：端到端私有化，管得住、看得见、审得出。",
+    "items": [
+      { "title": "智能体管控", "desc": "模型、MCP、Skills、知识库、内置规则统一配置，按任务、技术栈、岗位封装，按需分发。" },
+      { "title": "程序分析", "desc": "让 Agent 真正读懂企业代码库，支持智能体自主调用，覆盖软件生命周期全过程。" },
+      { "title": "知识复用", "desc": "团队会话知识与软工作流沉淀共享，避免重复劳动，让复杂任务稳定交付。" }
+    ],
+    "orbit": ["智能体", "模型", "MCP", "Skills", "知识库", "提示词"],
+    "coreName": "Enterprise Hub",
+    "coreSub": "CONTROL PLANE",
+    "badges": ["端到端私有化", "模型 / 数据不出内网", "国产芯片适配"],
+    "foot": "让分散的 AI 资源，成为一套<strong>可治理的企业能力</strong>。",
+    "cta": "了解平台"
+  },
+  "cases": {
+    "label": "<span>05</span> IN THE FIELD / 行业实践",
+    "title": "在要求最高的行业，<br>跑通<em>真实研发</em>",
+    "intro": "数据来自真实开发环境。金融、航天、能源、通信——在安全与可靠性要求最高的场景里，aiXcoder 已经规模化落地。",
+    "items": [
+      {
+        "industry": "金融",
+        "en": "FINANCE",
+        "metricValue": "35",
+        "metricUnit": "%+",
+        "label": "生成代码占比",
+        "desc": "某大型银行规模化应用。累计编码 800 万行、自动纠错 10 万次；6000+ 使用者、2000+ 日活，90% 开发者认为很有帮助。",
+        "stats": [
+          { "value": "800万", "label": "累计编码行数" },
+          { "value": "6000+", "label": "使用者" }
+        ]
+      },
+      {
+        "industry": "航天",
+        "en": "AEROSPACE",
+        "metricValue": "20",
+        "metricUnit": "+ 型号",
+        "label": "软件 · 9 个月交付",
+        "desc": "行业首个控制算法软件智能生成工具。自动解析算法设计文档，生成高可信 C 代码并做可靠性加固：200+ 算法模块，服务探月工程。",
+        "stats": [
+          { "value": "200+", "label": "算法模块" },
+          { "value": "9个月", "label": "交付周期" }
+        ]
+      },
+      {
+        "industry": "能源",
+        "en": "ENERGY",
+        "metricValue": "25",
+        "metricUnit": "万+ 行",
+        "label": "AI 生成代码",
+        "desc": "国内首个核电专用代码大模型。15 个实际项目，生成代码占比 29%、编译通过率 80%+，并在国产芯片上完成全栈适配。",
+        "stats": [
+          { "value": "80%+", "label": "编译通过率" },
+          { "value": "15", "label": "实际项目" }
+        ]
+      },
+      {
+        "industry": "通信",
+        "en": "TELECOM",
+        "metricValue": "70",
+        "metricUnit": "%+",
+        "label": "测试用例接受率",
+        "desc": "软件测试智能体规模化落地。需求 → 用例 → 脚本全流程自动生成：执行通过率 60%，测试脚本开发效率提升 50%。",
+        "stats": [
+          { "value": "60%", "label": "执行通过率" },
+          { "value": "+50%", "label": "脚本开发效率" }
+        ]
+      }
+    ],
+    "note": "因客户保密要求，部分客户名称未披露。以上数据来自真实交付项目。"
+  },
+  "about": {
+    "label": "<span>06</span> ABOUT / 关于我们",
+    "title": "从实验室，<br>到关键行业的<em>内网</em>",
+    "lead1": "aiXcoder 团队是国际上「基于深度学习的程序理解与生成」的先驱性研究者。自 2013 年起探索深度学习在代码理解与生成中的应用，2017 年成立北京硅心科技有限公司，正式从实验室走向产业实践。",
+    "lead2": "目前，aiXcoder 已在航天、通信、能源、金融等关键领域实现规模化落地，并于 2025 年 1 月完成 A++ 轮融资。",
+    "timeline": [
+      { "year": "2013", "title": "研究起点", "desc": "进入深度学习代码理解与生成领域，发表最早一批学术论文。" },
+      { "year": "2017", "title": "公司成立", "desc": "北京硅心科技有限公司成立，从实验室走向产业化。" },
+      { "year": "2025", "title": "A++ 轮融资", "desc": "完成 A++ 轮融资，持续加码企业级 AI 研发体系。" },
+      { "year": "2026", "title": "aiXapply-4B 开源", "desc": "4B 场景化专精小模型开源，准确率比肩千亿级模型。" }
+    ],
+    "credentials": [
+      { "kicker": "CERTIFICATION", "title": "信通院可信 AI 4+ 级", "desc": "代码大模型 · 智能编码工具 · 智能化成熟度" },
+      { "kicker": "QUALIFICATION", "title": "国家高新技术企业", "desc": "北京市「专精特新」企业" },
+      { "kicker": "ECOSYSTEM", "title": "华为昇腾技术认证", "desc": "海光 / 天数智芯 / 燧原 / 百信等兼容互认证" },
+      { "kicker": "STANDARD", "title": "工信部 AI 标委会成员", "desc": "MIIT/TC1 成员单位 · 多项行业标准核心编写单位" },
+      { "kicker": "RECOGNITION", "title": "福布斯中国 AI 科技 TOP 50", "desc": "北京市人工智能赋能行业发展典型案例" },
+      { "kicker": "RESEARCH", "title": "100+ 篇顶会论文", "desc": "多篇为智能化软件工程领域的开创性成果" }
+    ]
+  },
+  "contact": {
+    "label": "<span>07</span> GET STARTED / 企业咨询",
+    "title": "基于企业代码库，<br>实现高效<em>智能化研发</em>",
+    "lead": "需求评估 → 企业代码库 POC → 私有化上线。支持企业私有算力部署，含国产芯片。",
+    "cta": "预约技术评估",
+    "steps": [
+      { "title": "需求评估", "desc": "梳理研发场景、代码资产与安全边界，定义可验证的目标。" },
+      { "title": "企业代码库 POC", "desc": "在真实代码库上验证效果、成本与集成路径。" },
+      { "title": "私有化上线", "desc": "全内网部署，支持国产芯片与企业自有模型。" }
+    ]
+  },
+  "footer": {
+    "brandDesc": "基于代码大模型的智能化软件研发<br>国产自研 · 端到端私有化",
+    "columns": [
+      {
+        "title": "产品",
+        "links": [
+          { "label": "产品矩阵", "href": "#products", "external": false },
+          { "label": "Enterprise Hub", "href": "#platform", "external": false },
+          { "label": "aiXapply-4B", "href": "#model", "external": false }
+        ]
+      },
+      {
+        "title": "公司",
+        "links": [
+          { "label": "关于我们", "href": "#about", "external": false },
+          { "label": "行业实践", "href": "#cases", "external": false },
+          { "label": "解决方案", "href": "https://www.aixcoder.com/zh/services", "external": true }
+        ]
+      },
+      {
+        "title": "联系",
+        "links": [
+          { "label": "business@aixcoder.com", "href": "mailto:business@aixcoder.com", "external": false },
+          { "label": "预约技术评估", "href": "#contact", "external": false },
+          { "label": "官方站点", "href": "https://www.aixcoder.com/", "external": true }
+        ]
+      }
+    ],
+    "copyright": "© 2026 北京硅心科技有限公司 版权所有",
+    "beianLabel": "京ICP备17028945号-2",
+    "note": "信通院可信 AI 4+ 级认证 · 代码大模型 / 智能编码工具 / 智能化成熟度"
+  }
+}

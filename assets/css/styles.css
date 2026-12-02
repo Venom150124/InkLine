@@ -867,3 +867,56 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
   .step-dot::after { transform: scale(1); }
   .bar i { transform: scaleX(1); }
 }
+
+/* ---------- Language switch ---------- */
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .06em; color: var(--muted);
+}
+.lang-switch a { padding: 4px 2px; color: var(--muted); transition: color .2s; }
+.lang-switch a:hover { color: var(--violet); }
+.lang-switch a[aria-current="page"] { color: var(--text); font-weight: 600; }
+.lang-switch .sep { color: var(--line-strong); }
+.lang-switch--mobile { display: none; }
+
+/* ---------- English typography ---------- */
+html[lang="en"] {
+  --font-serif: "Space Grotesk", "Noto Sans", system-ui, sans-serif;
+}
+html[lang="en"] body { letter-spacing: -.005em; }
+html[lang="en"] .hero h1 {
+  max-width: 13em; line-height: 1.06; letter-spacing: -.045em;
+}
+html[lang="en"] h2 { line-height: 1.12; letter-spacing: -.04em; }
+html[lang="en"] .hero-lead,
+html[lang="en"] .section-intro,
+html[lang="en"] .pillar p,
+html[lang="en"] .case-desc { line-height: 1.75; }
+html[lang="en"] .console-steps li { font-size: 10.5px; }
+html[lang="en"] .step-name { white-space: normal; }
+html[lang="en"] .product-card { min-height: 330px; }
+html[lang="en"] .p-desc { line-height: 1.7; }
+html[lang="en"] .hub-strip-title { font-size: 17px; }
+html[lang="en"] .platform-list h3,
+html[lang="en"] .contact-steps b { letter-spacing: 0; }
+html[lang="en"] .cred b { line-height: 1.35; }
+html[lang="en"] .footer-cols h3 { letter-spacing: .12em; }
+
+@media (max-width: 1180px) {
+  .desktop-nav { gap: 18px; }
+  .header-actions { gap: 12px; }
+  .lang-switch { font-size: 9.5px; }
+}
+@media (max-width: 860px) {
+  .lang-switch--desktop { display: none; }
+  .lang-switch--mobile { display: inline-flex; margin-top: 10px; }
+  html[lang="en"] .product-card { min-height: 280px; }
+}
+
+/* English navigation needs more width; switch to the menu earlier to avoid wrapping. */
+@media (max-width: 1020px) {
+  html[lang="en"] .desktop-nav,
+  html[lang="en"] .lang-switch--desktop { display: none; }
+  html[lang="en"] .menu-toggle { display: flex; }
+  html[lang="en"] .lang-switch--mobile { display: inline-flex; margin-top: 10px; }
+}

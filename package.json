@@ -1,0 +1,17 @@
+{
+  "name": "aixcoder-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "aiXcoder corporate website with Chinese/English static i18n build",
+  "scripts": {
+    "build": "node scripts/build-i18n.mjs",
+    "check": "node scripts/build-i18n.mjs --check",
+    "test:unit": "node --test tests/unit/*.test.mjs",
+    "test:e2e": "node --test tests/e2e/*.test.mjs",
+    "test": "npm run build && npm run test:unit && npm run test:e2e"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

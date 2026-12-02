@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="{{htmlLang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{meta.title}}</title>
+  <meta name="description" content="{{meta.description}}">
+  <meta name="theme-color" content="#f4f1ec">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{meta.ogTitle}}">
+  <meta property="og:description" content="{{meta.ogDescription}}">
+  <meta property="og:image" content="{{meta.ogImageUrl}}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{meta.ogImageAlt}}">
+  <meta property="og:site_name" content="{{meta.ogSiteName}}">
+  <meta property="og:locale" content="{{ogLocale}}">
+  <meta property="og:locale:alternate" content="{{ogLocaleAlternate}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{meta.twitterTitle}}">
+  <meta name="twitter:description" content="{{meta.twitterDescription}}">
+  <meta name="twitter:image" content="{{meta.twitterImageUrl}}">
+  <link rel="icon" href="{{root}}assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="{{root}}assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="{{root}}assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{root}}assets/css/styles.css?v={{assetVersion}}">
+{{{seoHead}}}
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">
+  {{{jsonLd}}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">{{ui.skipLink}}</a>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <header class="site-header" data-header>
+    <div class="header-inner container">
+      <a class="brand" href="#top" aria-label="{{ui.brandHomeAria}}">
+        <img src="{{root}}assets/img/logo-ink.png" alt="aiXcoder" width="1766" height="384">
+      </a>
+      <nav class="desktop-nav" aria-label="{{nav.desktopAria}}">
+        <a href="{{nav.items.0.href}}">{{nav.items.0.label}}</a>
+        <a href="{{nav.items.1.href}}">{{nav.items.1.label}}</a>
+        <a href="{{nav.items.2.href}}">{{nav.items.2.label}}</a>
+        <a href="{{nav.items.3.href}}">{{nav.items.3.label}}</a>
+        <a href="{{nav.items.4.href}}">{{nav.items.4.label}}</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-mail" href="mailto:business@aixcoder.com">business@aixcoder.com</a>
+        <nav class="lang-switch lang-switch--desktop" aria-label="{{ui.langSwitchLabel}}" data-lang-switch>
+          <a href="{{lang.zhHref}}" hreflang="zh-CN" lang="zh-CN" {{{lang.zhCurrent}}}>中文</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <a href="{{lang.enHref}}" hreflang="en" lang="en" {{{lang.enCurrent}}}>English</a>
+        </nav>
+        <a class="btn btn-sm btn-primary" href="#contact">{{hero.ctaPrimary}} <span class="arr" aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle data-label-open="{{ui.menuOpen}}" data-label-close="{{ui.menuClose}}">
+          <span class="sr-only">{{ui.menuOpen}}</span>
+          <span class="menu-bars" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu inert>
+    <nav aria-label="{{nav.mobileAria}}">
+      <a href="{{nav.mobileItems.0.href}}"><span>{{nav.mobileItems.0.index}}</span> {{nav.mobileItems.0.label}}</a>
+      <a href="{{nav.mobileItems.1.href}}"><span>{{nav.mobileItems.1.index}}</span> {{nav.mobileItems.1.label}}</a>
+      <a href="{{nav.mobileItems.2.href}}"><span>{{nav.mobileItems.2.index}}</span> {{nav.mobileItems.2.label}}</a>
+      <a href="{{nav.mobileItems.3.href}}"><span>{{nav.mobileItems.3.index}}</span> {{nav.mobileItems.3.label}}</a>
+      <a href="{{nav.mobileItems.4.href}}"><span>{{nav.mobileItems.4.index}}</span> {{nav.mobileItems.4.label}}</a>
+      <a href="{{nav.mobileItems.5.href}}"><span>{{nav.mobileItems.5.index}}</span> {{nav.mobileItems.5.label}}</a>
+    </nav>
+    <div class="mobile-menu-foot">
+      <a href="mailto:business@aixcoder.com">business@aixcoder.com</a>
+      <span>{{hero.trustOrg}}</span>
+      <nav class="lang-switch lang-switch--mobile" aria-label="{{ui.langSwitchLabel}}" data-lang-switch>
+        <a href="{{lang.zhHref}}" hreflang="zh-CN" lang="zh-CN" {{{lang.zhCurrent}}}>中文</a>
+        <span class="sep" aria-hidden="true">/</span>
+        <a href="{{lang.enHref}}" hreflang="en" lang="en" {{{lang.enCurrent}}}>English</a>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-orb orb-a"></div>
+        <div class="hero-orb orb-b"></div>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow" data-reveal>
+            <span class="pulse" aria-hidden="true"></span>
+            {{hero.eyebrow}}
+          </p>
+          <h1 data-reveal style="--d:.06s">
+            {{{hero.title}}}
+          </h1>
+          <p class="hero-lead" data-reveal style="--d:.12s">
+            {{hero.lead}}
+          </p>
+          <div class="hero-cta" data-reveal style="--d:.18s">
+            <a class="btn btn-primary btn-lg" href="{{links.assessmentMailto}}">{{hero.ctaPrimary}} <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="btn btn-ghost btn-lg" href="#products">{{hero.ctaSecondary}} <span class="arr" aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-trust" data-reveal style="--d:.24s">
+            <span>{{hero.trustOrg}}</span>
+            <span class="dot-sep" aria-hidden="true"></span>
+            <span>{{hero.trustCert}}</span>
+          </p>
+        </div>
+
+        <div class="hero-visual" data-reveal style="--d:.18s">
+          <div class="console" role="img" aria-label="{{hero.console.aria}}">
+            <div class="console-head">
+              <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="console-title">HARNESS RUNTIME</span>
+              <span class="console-badge"><i aria-hidden="true"></i> PRIVATE</span>
+            </div>
+            <div class="console-body">
+              <p class="console-cmd"><span class="prompt">$</span> {{hero.console.command}} <span class="str">"{{hero.console.commandArg}}"</span><span class="caret" aria-hidden="true"></span></p>
+              <ol class="console-steps">
+                <li style="--i:0"><span class="step-dot"></span><span class="step-name">{{hero.console.steps.0.name}}</span><span class="step-meta">{{hero.console.steps.0.time}}</span></li>
+                <li style="--i:1"><span class="step-dot"></span><span class="step-name">{{hero.console.steps.1.name}}</span><span class="step-meta">{{hero.console.steps.1.time}}</span></li>
+                <li style="--i:2"><span class="step-dot"></span><span class="step-name">{{hero.console.steps.2.name}}</span><span class="step-meta">{{hero.console.steps.2.time}}</span></li>
+                <li style="--i:3"><span class="step-dot"></span><span class="step-name">{{hero.console.steps.3.name}}</span><span class="step-meta">{{hero.console.steps.3.time}}</span></li>
+                <li style="--i:4"><span class="step-dot"></span><span class="step-name">{{hero.console.steps.4.name}}</span><span class="step-meta">{{hero.console.steps.4.time}}</span></li>
+              </ol>
+              <div class="console-diff" aria-hidden="true">
+                <div class="diff-head"><span>{{hero.console.diffFile}}</span><span>{{hero.console.diffAdds}}</span></div>
+                <div class="diff-line add" style="--i:0">+ const route = await router.resolve(req)</div>
+                <div class="diff-line del" style="--i:1">− return legacyGateway.forward(req)</div>
+                <div class="diff-line add" style="--i:2">+ await audit.trace(route, { userId })</div>
+              </div>
+            </div>
+            <div class="console-foot">
+              <span><i class="ok" aria-hidden="true">✓</i> {{hero.console.footTests}}</span>
+              <span><i class="ok" aria-hidden="true">✓</i> {{hero.console.footSecret}}</span>
+            </div>
+          </div>
+          <div class="console-float">
+            <span class="float-num">{{hero.console.floatValue}}<small>{{hero.console.floatUnit}}</small></span>
+            <span class="float-label">{{{hero.console.floatLabel}}}</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero-stats-wrap">
+        <dl class="hero-stats" data-reveal>
+          <div><dt>{{hero.stats.year}}</dt><dd>{{hero.stats.yearLabel}}</dd></div>
+          <div><dt><span data-count="{{hero.stats.papers}}" data-suffix="+">{{hero.stats.papers}}+</span></dt><dd>{{hero.stats.papersLabel}}</dd></div>
+          <div><dt>{{hero.stats.certValue}}<small>{{hero.stats.certUnit}}</small></dt><dd>{{hero.stats.certLabel}}</dd></div>
+          <div><dt><span data-count="{{hero.stats.agents}}">{{hero.stats.agents}}</span></dt><dd>{{hero.stats.agentsLabel}}</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <div class="ticker" role="marquee" aria-label="{{ticker.aria}}">
+      <div class="ticker-track">
+        <span>{{ticker.items.0.label}} <i>{{ticker.items.0.en}}</i></span><b aria-hidden="true">✳</b>
+        <span>{{ticker.items.1.label}} <i>{{ticker.items.1.en}}</i></span><b aria-hidden="true">✳</b>
+        <span>{{ticker.items.2.label}} <i>{{ticker.items.2.en}}</i></span><b aria-hidden="true">✳</b>
+        <span>{{ticker.items.3.label}} <i>{{ticker.items.3.en}}</i></span><b aria-hidden="true">✳</b>
+        <span>{{ticker.items.4.label}} <i>{{ticker.items.4.en}}</i></span><b aria-hidden="true">✳</b>
+        <span aria-hidden="true">{{ticker.items.0.label}} <i>{{ticker.items.0.en}}</i></span><b aria-hidden="true">✳</b>
+        <span aria-hidden="true">{{ticker.items.1.label}} <i>{{ticker.items.1.en}}</i></span><b aria-hidden="true">✳</b>
+        <span aria-hidden="true">{{ticker.items.2.label}} <i>{{ticker.items.2.en}}</i></span><b aria-hidden="true">✳</b>
+        <span aria-hidden="true">{{ticker.items.3.label}} <i>{{ticker.items.3.en}}</i></span><b aria-hidden="true">✳</b>
+        <span aria-hidden="true">{{ticker.items.4.label}} <i>{{ticker.items.4.en}}</i></span><b aria-hidden="true">✳</b>
+      </div>
+    </div>
+
+    <section class="section approach" id="approach">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">{{{approach.label}}}</p>
+          <div class="section-head-main">
+            <h2 data-reveal>{{{approach.title}}}</h2>
+            <p class="section-intro" data-reveal style="--d:.08s">{{approach.intro}}</p>
+          </div>
+        </header>
+
+        <div class="pillars">
+          <article class="pillar" data-reveal>
+            <span class="pillar-index">01</span>
+            <div class="pillar-body">
+              <h3>{{approach.pillars.0.title}}</h3>
+              <p>{{approach.pillars.0.desc}}</p>
+              <ul class="chip-row">
+                <li>{{approach.pillars.0.tags.0}}</li><li>{{approach.pillars.0.tags.1}}</li><li>{{approach.pillars.0.tags.2}}</li><li>{{approach.pillars.0.tags.3}}</li>
+              </ul>
+            </div>
+            <div class="pillar-signal" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </article>
+
+          <article class="pillar" data-reveal style="--d:.06s">
+            <span class="pillar-index">02</span>
+            <div class="pillar-body">
+              <h3>{{approach.pillars.1.title}}</h3>
+              <p>{{approach.pillars.1.desc}}</p>
+              <ul class="chip-row">
+                <li>{{approach.pillars.1.tags.0}}</li><li>{{approach.pillars.1.tags.1}}</li><li>{{approach.pillars.1.tags.2}}</li><li>{{approach.pillars.1.tags.3}}</li>
+              </ul>
+            </div>
+            <div class="pillar-signal signal-b" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </article>
+
+          <article class="pillar" data-reveal style="--d:.12s">
+            <span class="pillar-index">03</span>
+            <div class="pillar-body">
+              <h3>{{approach.pillars.2.title}}</h3>
+              <p>{{approach.pillars.2.desc}}</p>
+              <ul class="chip-row">
+                <li>{{approach.pillars.2.tags.0}}</li><li>{{approach.pillars.2.tags.1}}</li><li>{{approach.pillars.2.tags.2}}</li><li>{{approach.pillars.2.tags.3}}</li>
+              </ul>
+            </div>
+            <div class="pillar-signal signal-c" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          </article>
+        </div>
+
+        <blockquote class="pull-quote" data-reveal>
+          <p>{{{approach.quote}}}</p>
+          <cite>{{approach.cite}}</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section model" id="model">
+      <div class="model-bg" aria-hidden="true"><span>4B</span></div>
+      <div class="container model-inner">
+        <div class="model-copy">
+          <p class="section-label light">{{{model.label}}}</p>
+          <div class="model-tags" data-reveal>
+            <span class="tag-solid">{{model.tags.0}}</span>
+            <span class="tag-line">{{model.tags.1}}</span>
+            <span class="tag-line">{{model.tags.2}}</span>
+          </div>
+          <h2 data-reveal style="--d:.05s">{{{model.title}}}</h2>
+          <p class="model-lead" data-reveal style="--d:.1s">{{model.lead}}</p>
+          <div class="model-metrics" data-reveal style="--d:.15s">
+            <div><b><span data-count="94.4" data-decimals="1">94.4</span><small>{{model.metrics.0.unit}}</small></b><span>{{model.metrics.0.label}}<em>{{model.metrics.0.note}}</em></span></div>
+            <div><b><span data-count="4">4</span><small>{{model.metrics.1.unit}}</small></b><span>{{model.metrics.1.label}}<em>{{model.metrics.1.note}}</em></span></div>
+            <div><b><span data-count="15">15</span><small>{{model.metrics.2.unit}}</small></b><span>{{model.metrics.2.label}}<em>{{model.metrics.2.note}}</em></span></div>
+            <div><b><span data-count="30">30</span><small>{{model.metrics.3.unit}}</small></b><span>{{model.metrics.3.label}}<em>{{model.metrics.3.note}}</em></span></div>
+          </div>
+          <div class="model-cta" data-reveal style="--d:.2s">
+            <a class="btn btn-light btn-lg" href="https://github.com/aixcoder-plugin/aiXapply-4B" target="_blank" rel="noopener">{{model.ctaRepo}} <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="link-arrow light" href="{{links.models}}" target="_blank" rel="noopener">{{model.ctaFamily}} <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+
+        <div class="model-card" role="group" data-reveal style="--d:.12s" aria-label="{{model.card.aria}}">
+          <div class="mc-head"><span>{{model.card.head}}</span><span class="mc-status"><i aria-hidden="true"></i> {{model.card.status}}</span></div>
+          <div class="mc-title">{{{model.card.titleHtml}}}</div>
+          <p class="mc-sub">{{model.card.sub}}</p>
+          <div class="mc-bars">
+            <div class="bar-row">
+              <div class="bar-label"><span>{{model.card.bars.0.label}}</span><b>{{model.card.bars.0.value}}</b></div>
+              <div class="bar"><i style="--v:94.4%"></i></div>
+            </div>
+            <div class="bar-row ghost">
+              <div class="bar-label"><span>{{model.card.bars.1.label}}</span><b>{{model.card.bars.1.value}}</b></div>
+              <div class="bar"><i style="--v:94.8%"></i></div>
+            </div>
+          </div>
+          <div class="mc-specs">
+            <div><span>{{model.card.specs.0.label}}</span><b>{{model.card.specs.0.value}}</b></div>
+            <div><span>{{model.card.specs.1.label}}</span><b>{{model.card.specs.1.value}}</b></div>
+            <div><span>{{model.card.specs.2.label}}</span><b>{{model.card.specs.2.value}}</b></div>
+            <div><span>{{model.card.specs.3.label}}</span><b>{{model.card.specs.3.value}}</b></div>
+          </div>
+          <div class="mc-note"><span aria-hidden="true">✳</span> {{model.card.note}}</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products" id="products">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">{{{products.label}}}</p>
+          <div class="section-head-main">
+            <h2 data-reveal>{{{products.title}}}</h2>
+            <p class="section-intro" data-reveal style="--d:.08s">{{products.intro}}</p>
+          </div>
+        </header>
+
+        <div class="product-grid">
+          <button class="product-card" type="button" data-product="plugin" data-reveal>
+            <span class="p-top"><span class="p-index">{{products.items.plugin.index}}</span><span class="p-open" aria-hidden="true">↗</span></span>
+            <span class="p-name">{{{products.items.plugin.cardName}}}</span>
+            <span class="p-cn">{{products.items.plugin.tagline}}</span>
+            <span class="p-desc">{{products.items.plugin.cardDesc}}</span>
+            <span class="p-tags"><i>{{products.items.plugin.tags.0}}</i><i>{{products.items.plugin.tags.1}}</i><i>{{products.items.plugin.tags.2}}</i></span>
+          </button>
+
+          <button class="product-card" type="button" data-product="cli" data-reveal style="--d:.04s">
+            <span class="p-top"><span class="p-index">{{products.items.cli.index}}</span><span class="p-open" aria-hidden="true">↗</span></span>
+            <span class="p-name">{{{products.items.cli.cardName}}}</span>
+            <span class="p-cn">{{products.items.cli.tagline}}</span>
+            <span class="p-desc">{{products.items.cli.cardDesc}}</span>
+            <span class="p-tags"><i>{{products.items.cli.tags.0}}</i><i>{{products.items.cli.tags.1}}</i><i>{{products.items.cli.tags.2}}</i></span>
+          </button>
+
+          <button class="product-card" type="button" data-product="test" data-reveal style="--d:.08s">
+            <span class="p-top"><span class="p-index">{{products.items.test.index}}</span><span class="p-open" aria-hidden="true">↗</span></span>
+            <span class="p-name">{{{products.items.test.cardName}}}</span>
+            <span class="p-cn">{{products.items.test.tagline}}</span>
+            <span class="p-desc">{{products.items.test.cardDesc}}</span>
+            <span class="p-tags"><i>{{products.items.test.tags.0}}</i><i>{{products.items.test.tags.1}}</i><i>{{products.items.test.tags.2}}</i></span>
+          </button>
+
+          <button class="product-card" type="button" data-product="wiki" data-reveal style="--d:.12s">
+            <span class="p-top"><span class="p-index">{{products.items.wiki.index}}</span><span class="p-open" aria-hidden="true">↗</span></span>
+            <span class="p-name">{{{products.items.wiki.cardName}}}</span>
+            <span class="p-cn">{{products.items.wiki.tagline}}</span>
+            <span class="p-desc">{{products.items.wiki.cardDesc}}</span>
+            <span class="p-tags"><i>{{products.items.wiki.tags.0}}</i><i>{{products.items.wiki.tags.1}}</i><i>{{products.items.wiki.tags.2}}</i></span>
+          </button>
+
+          <button class="product-card" type="button" data-product="requirement" data-reveal style="--d:.16s">
+            <span class="p-top"><span class="p-index">{{products.items.requirement.index}}</span><span class="p-open" aria-hidden="true">↗</span></span>
+            <span class="p-name">{{{products.items.requirement.cardName}}}</span>
+            <span class="p-cn">{{products.items.requirement.tagline}}</span>
+            <span class="p-desc">{{products.items.requirement.cardDesc}}</span>
+            <span class="p-tags"><i>{{products.items.requirement.tags.0}}</i><i>{{products.items.requirement.tags.1}}</i><i>{{products.items.requirement.tags.2}}</i></span>
+          </button>
+
+          <button class="product-card" type="button" data-product="math" data-reveal style="--d:.2s">
+            <span class="p-top"><span class="p-index">{{products.items.math.index}}</span><span class="p-open" aria-hidden="true">↗</span></span>
+            <span class="p-name">{{{products.items.math.cardName}}}</span>
+            <span class="p-cn">{{products.items.math.tagline}}</span>
+            <span class="p-desc">{{products.items.math.cardDesc}}</span>
+            <span class="p-tags"><i>{{products.items.math.tags.0}}</i><i>{{products.items.math.tags.1}}</i><i>{{products.items.math.tags.2}}</i></span>
+          </button>
+        </div>
+
+        <a class="hub-strip" href="#platform" data-reveal>
+          <span class="hub-strip-label">{{products.hubLabel}}</span>
+          <span class="hub-strip-title">{{products.hubTitle}}</span>
+          <span class="hub-strip-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="section platform" id="platform">
+      <div class="platform-bg" aria-hidden="true"></div>
+      <div class="container platform-inner">
+        <div class="platform-copy">
+          <p class="section-label light">{{{platform.label}}}</p>
+          <h2 data-reveal>{{{platform.title}}}</h2>
+          <p class="platform-lead" data-reveal style="--d:.06s">{{platform.lead}}</p>
+          <ol class="platform-list">
+            <li data-reveal style="--d:.1s">
+              <span>01</span>
+              <div><h3>{{platform.items.0.title}}</h3><p>{{platform.items.0.desc}}</p></div>
+            </li>
+            <li data-reveal style="--d:.14s">
+              <span>02</span>
+              <div><h3>{{platform.items.1.title}}</h3><p>{{platform.items.1.desc}}</p></div>
+            </li>
+            <li data-reveal style="--d:.18s">
+              <span>03</span>
+              <div><h3>{{platform.items.2.title}}</h3><p>{{platform.items.2.desc}}</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="platform-visual" data-reveal style="--d:.1s">
+          <div class="orbit-wrap">
+            <div class="orbit" aria-hidden="true">
+              <span class="ring ring-1"></span>
+              <span class="ring ring-2"></span>
+              <span class="ring ring-3"></span>
+              <span class="orbit-node n1">{{platform.orbit.0}}</span>
+              <span class="orbit-node n2">{{platform.orbit.1}}</span>
+              <span class="orbit-node n3">{{platform.orbit.2}}</span>
+              <span class="orbit-node n4">{{platform.orbit.3}}</span>
+              <span class="orbit-node n5">{{platform.orbit.4}}</span>
+              <span class="orbit-node n6">{{platform.orbit.5}}</span>
+              <div class="hub-core">
+                <span class="hub-mark">X</span>
+                <b><span>Enterprise</span> <span>Hub</span></b>
+                <small>{{platform.coreSub}}</small>
+              </div>
+            </div>
+          </div>
+          <div class="platform-badges">
+            <span><i aria-hidden="true">✓</i> {{platform.badges.0}}</span>
+            <span><i aria-hidden="true">✓</i> {{platform.badges.1}}</span>
+            <span><i aria-hidden="true">✓</i> {{platform.badges.2}}</span>
+          </div>
+        </div>
+      </div>
+      <div class="container platform-foot">
+        <p>{{{platform.foot}}}</p>
+        <a class="link-arrow light" href="{{links.platform}}" target="_blank" rel="noopener">{{platform.cta}} <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="section cases" id="cases">
+      <div class="container">
+        <header class="section-head">
+          <p class="section-label">{{{cases.label}}}</p>
+          <div class="section-head-main">
+            <h2 data-reveal>{{{cases.title}}}</h2>
+            <p class="section-intro" data-reveal style="--d:.08s">{{cases.intro}}</p>
+          </div>
+        </header>
+
+        <div class="case-grid">
+          <article class="case-card" data-reveal style="--accent:#5f53cb">
+            <div class="case-top"><span class="case-industry">{{cases.items.0.industry}}</span><span class="case-en">{{cases.items.0.en}}</span></div>
+            <div class="case-metric">{{cases.items.0.metricValue}}<small>{{cases.items.0.metricUnit}}</small></div>
+            <p class="case-label">{{cases.items.0.label}}</p>
+            <p class="case-desc">{{cases.items.0.desc}}</p>
+            <ul class="case-stats"><li><b>{{cases.items.0.stats.0.value}}</b>{{cases.items.0.stats.0.label}}</li><li><b>{{cases.items.0.stats.1.value}}</b>{{cases.items.0.stats.1.label}}</li></ul>
+          </article>
+
+          <article class="case-card" data-reveal style="--accent:#2f6f8f;--d:.05s">
+            <div class="case-top"><span class="case-industry">{{cases.items.1.industry}}</span><span class="case-en">{{cases.items.1.en}}</span></div>
+            <div class="case-metric">{{cases.items.1.metricValue}}<small>{{cases.items.1.metricUnit}}</small></div>
+            <p class="case-label">{{cases.items.1.label}}</p>
+            <p class="case-desc">{{cases.items.1.desc}}</p>
+            <ul class="case-stats"><li><b>{{cases.items.1.stats.0.value}}</b>{{cases.items.1.stats.0.label}}</li><li><b>{{cases.items.1.stats.1.value}}</b>{{cases.items.1.stats.1.label}}</li></ul>
+          </article>
+
+          <article class="case-card" data-reveal style="--accent:#b4682e;--d:.1s">
+            <div class="case-top"><span class="case-industry">{{cases.items.2.industry}}</span><span class="case-en">{{cases.items.2.en}}</span></div>
+            <div class="case-metric">{{cases.items.2.metricValue}}<small>{{cases.items.2.metricUnit}}</small></div>
+            <p class="case-label">{{cases.items.2.label}}</p>
+            <p class="case-desc">{{cases.items.2.desc}}</p>
+            <ul class="case-stats"><li><b>{{cases.items.2.stats.0.value}}</b>{{cases.items.2.stats.0.label}}</li><li><b>{{cases.items.2.stats.1.value}}</b>{{cases.items.2.stats.1.label}}</li></ul>
+          </article>
+
+          <article class="case-card" data-reveal style="--accent:#c24d3e;--d:.15s">
+            <div class="case-top"><span class="case-industry">{{cases.items.3.industry}}</span><span class="case-en">{{cases.items.3.en}}</span></div>
+            <div class="case-metric">{{cases.items.3.metricValue}}<small>{{cases.items.3.metricUnit}}</small></div>
+            <p class="case-label">{{cases.items.3.label}}</p>
+            <p class="case-desc">{{cases.items.3.desc}}</p>
+            <ul class="case-stats"><li><b>{{cases.items.3.stats.0.value}}</b>{{cases.items.3.stats.0.label}}</li><li><b>{{cases.items.3.stats.1.value}}</b>{{cases.items.3.stats.1.label}}</li></ul>
+          </article>
+        </div>
+        <p class="case-note" data-reveal>{{cases.note}}</p>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container about-inner">
+        <div class="about-head">
+          <p class="section-label">{{{about.label}}}</p>
+          <h2 data-reveal>{{{about.title}}}</h2>
+          <p class="about-lead" data-reveal style="--d:.06s">{{about.lead1}}</p>
+          <p class="about-lead" data-reveal style="--d:.1s">{{about.lead2}}</p>
+        </div>
+
+        <div class="about-aside" data-reveal style="--d:.08s">
+          <ol class="timeline">
+            <li><span class="tl-year">{{about.timeline.0.year}}</span><div><b>{{about.timeline.0.title}}</b><p>{{about.timeline.0.desc}}</p></div></li>
+            <li><span class="tl-year">{{about.timeline.1.year}}</span><div><b>{{about.timeline.1.title}}</b><p>{{about.timeline.1.desc}}</p></div></li>
+            <li><span class="tl-year">{{about.timeline.2.year}}</span><div><b>{{about.timeline.2.title}}</b><p>{{about.timeline.2.desc}}</p></div></li>
+            <li><span class="tl-year">{{about.timeline.3.year}}</span><div><b>{{about.timeline.3.title}}</b><p>{{about.timeline.3.desc}}</p></div></li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="credentials" data-reveal>
+          <div class="cred"><span class="cred-kicker">{{about.credentials.0.kicker}}</span><b>{{about.credentials.0.title}}</b><p>{{about.credentials.0.desc}}</p></div>
+          <div class="cred"><span class="cred-kicker">{{about.credentials.1.kicker}}</span><b>{{about.credentials.1.title}}</b><p>{{about.credentials.1.desc}}</p></div>
+          <div class="cred"><span class="cred-kicker">{{about.credentials.2.kicker}}</span><b>{{about.credentials.2.title}}</b><p>{{about.credentials.2.desc}}</p></div>
+          <div class="cred"><span class="cred-kicker">{{about.credentials.3.kicker}}</span><b>{{about.credentials.3.title}}</b><p>{{about.credentials.3.desc}}</p></div>
+          <div class="cred"><span class="cred-kicker">{{about.credentials.4.kicker}}</span><b>{{about.credentials.4.title}}</b><p>{{about.credentials.4.desc}}</p></div>
+          <div class="cred"><span class="cred-kicker">{{about.credentials.5.kicker}}</span><b>{{about.credentials.5.title}}</b><p>{{about.credentials.5.desc}}</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="contact-bg" aria-hidden="true"><span class="contact-x">X</span></div>
+      <div class="container contact-inner">
+        <div class="contact-copy">
+          <p class="section-label light">{{{contact.label}}}</p>
+          <h2 data-reveal>{{{contact.title}}}</h2>
+          <p data-reveal style="--d:.06s">{{contact.lead}}</p>
+          <div class="contact-actions" data-reveal style="--d:.12s">
+            <a class="btn btn-light btn-lg" href="{{links.assessmentMailto}}">{{contact.cta}} <span class="arr" aria-hidden="true">↗</span></a>
+            <a class="contact-mail" href="mailto:business@aixcoder.com">business@aixcoder.com</a>
+          </div>
+        </div>
+        <ol class="contact-steps" data-reveal style="--d:.1s">
+          <li><span>01</span><div><b>{{contact.steps.0.title}}</b><p>{{contact.steps.0.desc}}</p></div></li>
+          <li><span>02</span><div><b>{{contact.steps.1.title}}</b><p>{{contact.steps.1.desc}}</p></div></li>
+          <li><span>03</span><div><b>{{contact.steps.2.title}}</b><p>{{contact.steps.2.desc}}</p></div></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div class="footer-brand">
+        <a href="#top" aria-label="{{ui.brandHomeAria}}"><img src="{{root}}assets/img/logo-white.png" alt="aiXcoder" width="1766" height="384"></a>
+        <p>{{{footer.brandDesc}}}</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h3>{{footer.columns.0.title}}</h3>
+          <a href="{{footer.columns.0.links.0.href}}">{{footer.columns.0.links.0.label}}</a>
+          <a href="{{footer.columns.0.links.1.href}}">{{footer.columns.0.links.1.label}}</a>
+          <a href="{{footer.columns.0.links.2.href}}">{{footer.columns.0.links.2.label}}</a>
+        </div>
+        <div>
+          <h3>{{footer.columns.1.title}}</h3>
+          <a href="{{footer.columns.1.links.0.href}}">{{footer.columns.1.links.0.label}}</a>
+          <a href="{{footer.columns.1.links.1.href}}">{{footer.columns.1.links.1.label}}</a>
+          <a href="{{footer.columns.1.links.2.href}}" target="_blank" rel="noopener">{{footer.columns.1.links.2.label}}</a>
+        </div>
+        <div>
+          <h3>{{footer.columns.2.title}}</h3>
+          <a href="{{footer.columns.2.links.0.href}}">{{footer.columns.2.links.0.label}}</a>
+          <a href="{{footer.columns.2.links.1.href}}">{{footer.columns.2.links.1.label}}</a>
+          <a href="{{footer.columns.2.links.2.href}}" target="_blank" rel="noopener">{{footer.columns.2.links.2.label}}</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>{{footer.copyright}}</p>
+      <p><a href="https://beian.miit.gov.cn" target="_blank" rel="noopener">{{footer.beianLabel}}</a></p>
+      <p class="footer-note">{{footer.note}}</p>
+    </div>
+  </footer>
+
+  <dialog class="product-dialog" data-product-dialog aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <span class="dialog-index" data-dialog-index>{{products.items.plugin.index}}</span>
+      <button class="dialog-close" type="button" data-dialog-close aria-label="{{ui.dialogCloseAria}}">✕</button>
+    </div>
+    <div class="dialog-body">
+      <p class="dialog-kicker" data-dialog-kicker>{{products.items.plugin.dialog.kicker}}</p>
+      <h2 id="dialog-title" data-dialog-title>{{products.items.plugin.dialog.title}}</h2>
+      <p class="dialog-cn" data-dialog-cn>{{products.items.plugin.dialog.tagline}}</p>
+      <p class="dialog-desc" data-dialog-desc>{{products.items.plugin.dialog.desc}}</p>
+      <h3>{{ui.dialogCapability}}</h3>
+      <ul class="dialog-list" data-dialog-list>
+        <li>{{products.items.plugin.dialog.points.0}}</li>
+        <li>{{products.items.plugin.dialog.points.1}}</li>
+        <li>{{products.items.plugin.dialog.points.2}}</li>
+        <li>{{products.items.plugin.dialog.points.3}}</li>
+      </ul>
+      <div class="dialog-meta" data-dialog-meta>
+        <span>{{products.items.plugin.dialog.meta.0}}</span>
+        <span>{{products.items.plugin.dialog.meta.1}}</span>
+        <span>{{products.items.plugin.dialog.meta.2}}</span>
+      </div>
+    </div>
+    <div class="dialog-foot">
+      <a class="btn btn-primary" href="{{links.productMailto}}">{{ui.dialogConsult}} <span class="arr" aria-hidden="true">↗</span></a>
+      <button class="link-arrow" type="button" data-dialog-close>{{ui.dialogCloseText}} <span aria-hidden="true">✕</span></button>
+    </div>
+  </dialog>
+
+  <script src="{{root}}assets/js/i18n/{{locale}}.js?v={{assetVersion}}"></script>
+  <script src="{{root}}assets/js/main.js?v={{assetVersion}}"></script>
+</body>
+</html>
